@@ -31,7 +31,7 @@ app.post('/pumpkin', (req, res) => {
 
 app.post('/rke143', (req, res) => {
     console.log(req.body);
-    if (req.body.username === 'rke' && req.body.password === '143') {
+    if (req.body.nimi === 'rke' && req.body.kood === '143') {
         res.status(200).json({nodejsData});
     } else {
         res.status(401).json({ message: 'invalid credentials' });
